@@ -1,0 +1,54 @@
+{
+  "format_version": 1,
+  "name": "legacy_baseline_full_cv",
+  "metrics": {
+    "name": "legacy_baseline_full_cv",
+    "threshold": 0.387,
+    "f1": 0.7337250293772033,
+    "precision": 0.7454632282712512,
+    "recall": 0.7223507635354003,
+    "roc_auc": 0.9543313480818493,
+    "pr_auc": 0.7448766309951624,
+    "positive_rate": 0.03877275168033773,
+    "best_iteration": 1200
+  },
+  "params": {
+    "n_estimators": 1200,
+    "learning_rate": 0.03,
+    "num_leaves": 63,
+    "max_depth": -1,
+    "min_child_samples": 20,
+    "scale_pos_weight": 24.0,
+    "reg_lambda": 2.0,
+    "reg_alpha": 0.0,
+    "subsample": 0.85,
+    "colsample_bytree": 0.85,
+    "min_split_gain": 0.0
+  },
+  "selected_feature_count": 80,
+  "bag_weights": [
+    0.1,
+    0.7,
+    0.2
+  ],
+  "noise_removed": 800,
+  "trained_model_count": 15,
+  "bundle_path": "model_bundle.joblib",
+  "booster_files": [
+    "fold_01_bag_00.txt",
+    "fold_01_bag_01.txt",
+    "fold_01_bag_02.txt",
+    "fold_02_bag_00.txt",
+    "fold_02_bag_01.txt",
+    "fold_02_bag_02.txt",
+    "fold_03_bag_00.txt",
+    "fold_03_bag_01.txt",
+    "fold_03_bag_02.txt",
+    "fold_04_bag_00.txt",
+    "fold_04_bag_01.txt",
+    "fold_04_bag_02.txt",
+    "fold_05_bag_00.txt",
+    "fold_05_bag_01.txt",
+    "fold_05_bag_02.txt"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "plateau_restore09_remove_next02",
+  "public_score": 0.71726,
+  "baseline_threshold": 0.387,
+  "positive_predictions": 506,
+  "positive_rate": 0.03747592949192712,
+  "removed_row_ids": [
+    12281,
+    10198,
+    11992,
+    11308,
+    9000,
+    4833,
+    5424,
+    7282,
+    12018,
+    10837
+  ],
+  "restored_row_id": 3356,
+  "replacement_removed_row_id": 10837,
+  "added_row_ids": [
+    5424,
+    3186,
+    13347,
+    4930,
+    8055,
+    8089,
+    12534,
+    2094,
+    5628,
+    9807
+  ],
+  "path": "reports/submissions/submission.csv"
+}

@@ -1,0 +1,2 @@
+﻿candidate,f1,precision,recall,roc_auc,pr_auc,threshold,positive_rate,selected_feature_count,trained_model_count,elapsed_sec
+legacy_baseline_full_cv,0.7337250293772033,0.7454632282712512,0.7223507635354003,0.9543313480818493,0.7448766309951624,0.387,0.03877275168033773,80,15,396.4565592910003
